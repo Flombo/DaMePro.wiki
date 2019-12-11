@@ -15,6 +15,8 @@
   https://www.youtube.com/watch?v=Cpd3ExAcJdI
   
   https://www.youtube.com/watch?v=K7hBd012CyU
+
+  https://www.artstation.com/artwork/QeVGl
   
 ## Houdini Tutorial (Melting objects)
   
