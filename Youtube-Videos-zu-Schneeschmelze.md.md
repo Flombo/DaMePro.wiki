@@ -25,3 +25,9 @@
 ## Vellum in Houdini
 
   https://vimeo.com/search?q=vellum+houdini
+
+## Disney Guide to simulate snow
+
+  https://www.youtube.com/watch?v=z4e9i0sCX7c
+
+
